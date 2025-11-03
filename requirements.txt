@@ -1,0 +1,35 @@
+# -- Core Framework --
+Flask
+
+# -- Database & ORM --
+Flask-SQLAlchemy
+Flask-Migrate
+psycopg2-binary # PostgreSQL driver for production
+
+# -- Authentication & Security --
+Flask-Login
+Flask-Bcrypt
+
+# -- Forms & Input Validation --
+Flask-WTF
+email-validator
+phonenumbers
+
+# -- Configuration --
+python-dotenv
+
+# -- API Integration --
+requests # For calling external APIs (Parts Suppliers, VIN Decoder)
+
+# -- Customer Communication (CRM) --
+twilio # For sending SMS notifications
+Flask-Mail
+
+# -- Reporting --
+WeasyPrint # For generating PDF invoices and reports from HTML
+pandas # For complex data analysis and CSV exports
+
+# -- Development Tools (Code Quality) --
+black
+flake8
+isort
